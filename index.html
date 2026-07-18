@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rime Tazout, Software Engineer and Writer</title>
+<meta name="description" content="Rime Tazout, software engineer, writer, strategist. A coffee shop walkthrough.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg id="thread-svg" viewBox="0 0 100 3600" preserveAspectRatio="none" aria-hidden="true">
+  <path id="thread-path" d="M 92 0 C 40 200, 10 400, 88 600 C 150 800, 20 1000, 30 1200 C 40 1400, 90 1600, 20 1800 C -20 2000, 80 2200, 30 2400 C -10 2600, 70 2800, 40 3000 C 20 3150, 60 3300, 50 3600" />
+</svg>
+
+<div id="cursor-sticker" aria-hidden="true"></div>
+
+<nav id="chapter-nav" aria-label="Table navigation">
+  <div class="nav-inner">
+    <a href="#ch0" class="nav-dot" data-ch="0" aria-label="The Door Opens"><span>the door</span></a>
+    <a href="#ch1" class="nav-dot" data-ch="1" aria-label="The Coffee Order"><span>the order</span></a>
+    <a href="#ch3" class="nav-dot" data-ch="3" aria-label="The Project Table"><span>the table</span></a>
+    <a href="#ch6" class="nav-dot" data-ch="6" aria-label="The Systems Room"><span>the systems room</span></a>
+    <a href="#ch7" class="nav-dot" data-ch="7" aria-label="The Coffee Counter"><span>the counter</span></a>
+    <a href="#ch2" class="nav-dot" data-ch="2" aria-label="The Bookshelf"><span>the shelf</span></a>
+    <a href="#ch9" class="nav-dot" data-ch="9" aria-label="Contact"><span>contact</span></a>
+  </div>
+  <div class="coffee-meter" aria-hidden="true" title="how far into the story you are">
+    <div class="coffee-cup"><div class="coffee-fill" id="coffee-fill"></div></div>
+  </div>
+</nav>
+
+<!-- ============ CH 0, THE DOOR OPENS ============ -->
+<header id="ch0" class="chapter chapter-prelude">
+  <div class="steam-field" id="steam-field"></div>
+  <div class="floating-stickers" id="prelude-stickers"></div>
+  <div class="prelude-content">
+    <p class="eyebrow mono">the door opens</p>
+    <h1 id="typewriter-title"><span id="typewriter-text"></span><span class="cursor-blink">|</span></h1>
+    <p class="prelude-copy">You push open the door. A bell chimes. The smell of espresso and old books wraps around you.
+    There's a table by the window with a laptop and a half-finished build. That's my table. Pull up a chair.</p>
+    <div class="ada-quote">
+      <p class="serif-italic">"That brain of mine is something more than merely mortal, as time will show."</p>
+      <cite class="mono">Ada Lovelace</cite>
+    </div>
+    <div class="prelude-portrait">
+      <img src="assets/rime-portrait.jpeg" alt="Portrait of Rime Tazout" />
+    </div>
+    <a href="#ch1" class="scroll-cue mono">go find your seat</a>
+  </div>
+</header>
+
+<!-- ============ CH 1, THE COFFEE ORDER ============ -->
+<section id="ch1" class="chapter chapter-cream">
+  <div class="chapter-heading reveal">
+    <p class="eyebrow mono">table one</p>
+    <h2>The Coffee Order</h2>
+    <p class="chapter-sub">The barista knows me. "The usual?" Always. iced americano, no sugar. I take my code the same way, clean and strong.</p>
+  </div>
+
+  <div class="split-block reveal">
+    <div class="split-text">
+      <p>I'm Rime Tazout, 19, from Casablanca. I see patterns where others see chaos. Software engineer at Cardiff Met, with a Baccalaureate in applied physics and chemistry behind me, currently building things in Angular, Flutter, and Spring Boot. I read people like code and I chase new experiences because stagnation is death.</p>
+      <p class="grace-line">Grace Hopper once said it is easier to ask forgiveness than permission. Honestly, she would approve of how I ship things.</p>
+      <h3 class="mono small-caps">On the menu, skills</h3>
+      <div id="skill-tree"></div>
+      <h3 class="mono small-caps" style="margin-top:22px;">Public speaking</h3>
+      <div class="speaking-badge">
+        <span class="picon" data-icon="mic" data-size="2.2"></span>
+        <p>Public speaking, cross-team presentation, and communicating technical work to non-technical audiences, developed through internships and university leadership work. Detailed further in the counter, below.</p>
+      </div>
+    </div>
+    <div class="split-visual">
+      <h3 class="mono small-caps">Language cup sizes</h3>
+      <div id="coffee-languages"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CH 3, THE PROJECT TABLE ============ -->
+<section id="ch3" class="chapter chapter-cream">
+  <div class="chapter-heading reveal">
+    <p class="eyebrow mono">table two</p>
+    <h2>The Project Table</h2>
+    <p class="chapter-sub">This table is where the magic happens. Tell me your zodiac, your coffee order, and your genre. I'll tell you what to read, what to wear, and what to drink.</p>
+    <p class="katherine-line">Katherine Johnson calculated trajectories by hand. I calculate recommendations with Python, ported here to run live, in your browser. Same energy.</p>
+  </div>
+  <div class="app-frame reveal" id="book-app">
+    <div class="app-topbar mono">book-generator, live, real logic, real data (99 books)</div>
+    <div id="book-root"></div>
+  </div>
+</section>
+
+<!-- ============ CH 6, THE SYSTEMS ROOM ============ -->
+<section id="ch6" class="chapter chapter-dark">
+  <div class="chapter-heading reveal">
+    <p class="eyebrow mono">table three, behind the door</p>
+    <h2>The Systems Room</h2>
+    <p class="chapter-sub">This is where I build the serious stuff. I can't show you the live database, but I can walk you through every screen, every flow, every decision.</p>
+    <p class="radia-line">Radia Perlman invented the spanning tree protocol. I'm still learning to make systems that elegant.</p>
+    <p class="hint mono">Honest label, these are pixel-faithful walkthroughs of my real screens, real colors, real fonts, real layouts, real copy, not connected to my live databases, which aren't deployed publicly.</p>
+  </div>
+
+  <div class="project-gallery reveal" id="systems-gallery">
+    <button class="project-card" data-room="hrm">
+      <span class="pc-tag mono">walkthrough</span>
+      <span class="pc-title">Full-Stack HRMS</span>
+      <span class="pc-stack mono">Flutter, Spring Boot, MySQL, JWT</span>
+    </button>
+    <button class="project-card" data-room="hospital">
+      <span class="pc-tag mono">walkthrough</span>
+      <span class="pc-title">Hospital Management System</span>
+      <span class="pc-stack mono">Spring Boot, MySQL, Pharmacy, Maintenance</span>
+    </button>
+    <button class="project-card" data-room="shop">
+      <span class="pc-tag mono">walkthrough</span>
+      <span class="pc-title">RIMA CRAFTS, Shopping App</span>
+      <span class="pc-stack mono">Java, JavaFX, REST, WebSocket, real chatbot logic</span>
+    </button>
+  </div>
+
+  <div class="project-room" id="project-room" aria-hidden="true">
+    <div class="room-inner">
+      <button class="room-close" id="room-close" aria-label="Close">x</button>
+      <div id="room-content"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CH 7, THE COFFEE COUNTER ============ -->
+<section id="ch7" class="chapter chapter-beige">
+  <div class="chapter-heading reveal">
+    <p class="eyebrow mono">table four</p>
+    <h2>The Coffee Counter</h2>
+    <p class="chapter-sub">This is my timeline. It's not just a resume, it's my journey. Every coffee kept me going.</p>
+  </div>
+  <div class="counter-timeline reveal" id="counter-timeline"></div>
+</section>
+
+<!-- ============ CH 2, THE BOOKSHELF ============ -->
+<section id="ch2" class="chapter chapter-rose">
+  <div class="chapter-heading reveal">
+    <p class="eyebrow mono">table five</p>
+    <h2>The Bookshelf</h2>
+    <p class="chapter-sub">See that shelf? That's my writing corner. This is where the poet and the engineer meet, in the margins between code and verse.</p>
+  </div>
+  <div class="pixel-bookshelf-wrap reveal">
+    <div id="pixel-bookshelf"></div>
+    <div class="books-row">
+      <a class="book-card" href="https://www.amazon.de/-/en/dp/B0H4LP52QL" target="_blank" rel="noopener">
+        <div id="cover-moon" class="pixel-cover"></div>
+        <span class="book-title">The Poet Who Swallowed the Moon</span>
+        <span class="book-label mono">read it</span>
+      </a>
+      <a class="book-card" href="https://www.amazon.se/s?k=roses+and+theives" target="_blank" rel="noopener">
+        <div id="cover-roses" class="pixel-cover"></div>
+        <span class="book-title">Roses and Thieves</span>
+        <span class="book-label mono">read it</span>
+      </a>
+    </div>
+    <div class="poem-excerpts" id="poem-excerpts"></div>
+  </div>
+  <p class="hint mono" style="text-align:center;">Roses and Thieves is data in my own recommendation engine. Head back to the project table and try Romance.</p>
+</section>
+
+<!-- ============ CH 9, CONTACT ============ -->
+<section id="ch9" class="chapter chapter-prelude chapter-final">
+  <div class="final-content reveal">
+    <p class="eyebrow mono">the door, again</p>
+    <h2>Contact</h2>
+    <p class="chapter-sub">The fastest ways to reach me.</p>
+
+    <div class="final-links">
+      <a href="https://github.com/cloudy-soul/cloudy-soul" target="_blank" rel="noopener" class="mono">GitHub</a>
+      <a href="mailto:tazout.rime.work@gmail.com" class="mono">Email</a>
+    </div>
+
+    <blockquote class="closing-quote">
+      From Casablanca to the cloud, this is just the beginning.
+    </blockquote>
+
+    <p class="footer-note mono">Casablanca, Morocco.</p>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/data-books.js"></script>
+<script src="js/book-engine.js"></script>
+<script src="js/data-hrm.js"></script>
+<script src="js/data-hospital.js"></script>
+<script src="js/data-shop.js"></script>
+<script src="js/shop-chatbot.js"></script>
+<script src="js/data-poems.js"></script>
+<script src="js/pixel-art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
